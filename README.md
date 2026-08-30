@@ -491,6 +491,7 @@ One Dark Pro | Dracula | Catppuccin | Tokyo Night | Night Owl
 | [v0.dev](https://v0.dev) | UI generation |
 | [ChatGPT](https://chat.openai.com) | Coding help |
 | [Claude](https://claude.ai) | Code explanation |
+| [Agent QA](https://github.com/vostride/agent-qa) | Natural-language web and mobile QA |
 | [Phind](https://phind.com) | Dev-focused search |
 | [Codeium](https://codeium.com) | Free Copilot alternative |
 
